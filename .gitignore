@@ -1,0 +1,13 @@
+# OS and editor files
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
+*.tmp
+*.bak
+
+# Simulation output and backups
+*.raw
+*.log
+*.ms14 (Security copy)
+*.zip
