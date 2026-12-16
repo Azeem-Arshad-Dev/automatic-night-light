@@ -59,6 +59,9 @@ Expected readings with a multimeter: about 8.3 V on the + rail, about 1.3 V at p
 
 The design was simulated in ngspice with a BC547B model, a 1N4007 model and a white LED model, with the LDR replaced by a swept or switched resistor. The results are in Section 9 of the report: the LED goes from off to full brightness over a change of about 17% in LDR resistance, and changing the transistor gain from 110 to 800 moves the switching point by only about 5%. The netlist itself is not in this repo.
 
-## Authors
+## Group members
 
-Azeem and Abubakar Bin Kaleem.
+| Name | SAP ID |
+|------|--------|
+| Azeem | 70180312 |
+| Abubakar Bin Kaleem | 70180889 |
